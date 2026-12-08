@@ -2,7 +2,7 @@
 
 **An Autonomous Kubernetes Intelligence & Causal Dependency Analysis Platform**
 
-Hackathon frontend prototype — AI-powered Kubernetes operations demo with mocked data.
+frontend prototype — AI-powered Kubernetes operations demo with mocked data.
 
 ## Tech Stack
 
